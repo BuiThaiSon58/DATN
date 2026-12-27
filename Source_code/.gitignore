@@ -1,0 +1,34 @@
+# Local Python environments and generated caches only.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local PDF inputs and PDF exports.
+*.[pP][dD][fF]
+
+# Local historical chunking archives and diagnostic runs.
+/chunk/archive/benchmark_pre_unified_20261106/chunking/
+/chunk/archive/locked_chunking_original/
+/output/sgstr_dpm_q2_2026_test/
+/output/sgstr_dpm_page29_20261126/
+
+# Generated SG-STR inference traces.
+source_evidence.jsonl
+/storage/
+
+# Local Final v1 research archive.
+/chunk/benchmark/results/analysis/FINAL_V1_RESEARCH_ARCHIVE.tar.gz
+
+# Local credentials.
+.env
+.env.*
+!.env.example
+
+~$*.pptx
+
+# Microsoft Office temporary lock files.
+~$*.docx
