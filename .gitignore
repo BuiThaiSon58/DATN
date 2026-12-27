@@ -1,1 +1,7 @@
-﻿File_data/
+/File_data/*
+!/File_data/README.md
+/report/
+/turnitin/
+/Phiếu theo dõi tiến độ/
+/poster/
+/DA156_52300058_52300059/
